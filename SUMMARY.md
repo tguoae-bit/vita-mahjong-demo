@@ -73,7 +73,7 @@ layouts.ts（布局模板）
 
 | 交付物 | 链接 |
 |--------|------|
-| 可访问的 Web URL | https://vita-mahjong-demo.vercel.app |
-| GitHub 仓库 | （见提交附件） |
+| 可访问的 Web URL | （部署后填入） |
+| GitHub 仓库 | https://github.com/tguoae-bit/vita-mahjong-demo |
 | README.md | 根目录 |
 | SUMMARY.md | 本文档 |
