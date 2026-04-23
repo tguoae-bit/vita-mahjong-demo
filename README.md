@@ -2,6 +2,8 @@
 
 仿照 Vita Mahjong（Google Play 1 亿+ 下载）制作的精简版 Web Demo，面试作业项目。
 
+**[在线体验 →](https://vita-mahjong-demo.vercel.app)** | **[GitHub →](https://github.com/tguoae-bit/vita-mahjong-demo)**
+
 ---
 
 ## 项目简介
