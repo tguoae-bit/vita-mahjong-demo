@@ -1,0 +1,170 @@
+{
+  "levelId": 2,
+  "difficulty": 2,
+  "gridSize": [
+    5,
+    4
+  ],
+  "tiles": [
+    {
+      "id": "t_2_0",
+      "x": 2,
+      "y": 2,
+      "z": 0,
+      "face": {
+        "shape": "triangle_filled",
+        "color": "red"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_2_1",
+      "x": 2,
+      "y": 1,
+      "z": 0,
+      "face": {
+        "shape": "circle_empty",
+        "color": "purple"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_2_2",
+      "x": 1,
+      "y": 2,
+      "z": 0,
+      "face": {
+        "shape": "square_filled",
+        "color": "green"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_2_3",
+      "x": 3,
+      "y": 2,
+      "z": 0,
+      "face": {
+        "shape": "square_filled",
+        "color": "yellow"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_2_4",
+      "x": 2,
+      "y": 3,
+      "z": 0,
+      "face": {
+        "shape": "circle_empty",
+        "color": "red"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_2_5",
+      "x": 2,
+      "y": 0,
+      "z": 0,
+      "face": {
+        "shape": "circle_empty",
+        "color": "purple"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_2_6",
+      "x": 1,
+      "y": 1,
+      "z": 0,
+      "face": {
+        "shape": "circle_filled",
+        "color": "red"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_2_7",
+      "x": 3,
+      "y": 1,
+      "z": 0,
+      "face": {
+        "shape": "square_filled",
+        "color": "green"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_2_8",
+      "x": 0,
+      "y": 2,
+      "z": 0,
+      "face": {
+        "shape": "triangle_filled",
+        "color": "red"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_2_9",
+      "x": 4,
+      "y": 2,
+      "z": 0,
+      "face": {
+        "shape": "circle_empty",
+        "color": "red"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_2_10",
+      "x": 1,
+      "y": 3,
+      "z": 0,
+      "face": {
+        "shape": "square_filled",
+        "color": "yellow"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_2_11",
+      "x": 3,
+      "y": 3,
+      "z": 0,
+      "face": {
+        "shape": "circle_filled",
+        "color": "red"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    }
+  ],
+  "toolCounts": {
+    "hint": 3,
+    "shuffle": 3
+  }
+}

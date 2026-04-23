@@ -1,0 +1,378 @@
+{
+  "levelId": 7,
+  "difficulty": 7,
+  "gridSize": [
+    6,
+    6
+  ],
+  "tiles": [
+    {
+      "id": "t_7_0",
+      "x": 3,
+      "y": 3,
+      "z": 0,
+      "face": {
+        "shape": "circle_empty",
+        "color": "purple"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_7_1",
+      "x": 3,
+      "y": 2,
+      "z": 0,
+      "face": {
+        "shape": "triangle_filled",
+        "color": "purple"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_7_2",
+      "x": 2,
+      "y": 3,
+      "z": 0,
+      "face": {
+        "shape": "circle_filled",
+        "color": "blue"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_7_3",
+      "x": 4,
+      "y": 3,
+      "z": 0,
+      "face": {
+        "shape": "circle_empty",
+        "color": "purple"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_7_4",
+      "x": 3,
+      "y": 4,
+      "z": 0,
+      "face": {
+        "shape": "circle_filled",
+        "color": "purple"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_7_5",
+      "x": 3,
+      "y": 1,
+      "z": 0,
+      "face": {
+        "shape": "square_filled",
+        "color": "green"
+      },
+      "initialState": "back",
+      "isRemoved": false,
+      "currentState": "back"
+    },
+    {
+      "id": "t_7_6",
+      "x": 2,
+      "y": 2,
+      "z": 0,
+      "face": {
+        "shape": "triangle_filled",
+        "color": "purple"
+      },
+      "initialState": "back",
+      "isRemoved": false,
+      "currentState": "back"
+    },
+    {
+      "id": "t_7_7",
+      "x": 4,
+      "y": 2,
+      "z": 0,
+      "face": {
+        "shape": "triangle_filled",
+        "color": "purple"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_7_8",
+      "x": 1,
+      "y": 3,
+      "z": 0,
+      "face": {
+        "shape": "triangle_filled",
+        "color": "red"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_7_9",
+      "x": 5,
+      "y": 3,
+      "z": 0,
+      "face": {
+        "shape": "square_filled",
+        "color": "green"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_7_10",
+      "x": 2,
+      "y": 4,
+      "z": 0,
+      "face": {
+        "shape": "circle_empty",
+        "color": "green"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_7_11",
+      "x": 4,
+      "y": 4,
+      "z": 0,
+      "face": {
+        "shape": "triangle_filled",
+        "color": "red"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_7_12",
+      "x": 3,
+      "y": 5,
+      "z": 0,
+      "face": {
+        "shape": "circle_filled",
+        "color": "blue"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_7_13",
+      "x": 3,
+      "y": 0,
+      "z": 0,
+      "face": {
+        "shape": "triangle_filled",
+        "color": "yellow"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_7_14",
+      "x": 2,
+      "y": 1,
+      "z": 0,
+      "face": {
+        "shape": "circle_empty",
+        "color": "purple"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_7_15",
+      "x": 4,
+      "y": 1,
+      "z": 0,
+      "face": {
+        "shape": "circle_empty",
+        "color": "green"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_7_16",
+      "x": 1,
+      "y": 2,
+      "z": 0,
+      "face": {
+        "shape": "circle_filled",
+        "color": "blue"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_7_17",
+      "x": 5,
+      "y": 2,
+      "z": 0,
+      "face": {
+        "shape": "square_filled",
+        "color": "green"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_7_18",
+      "x": 0,
+      "y": 3,
+      "z": 0,
+      "face": {
+        "shape": "circle_filled",
+        "color": "purple"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_7_19",
+      "x": 3,
+      "y": 3,
+      "z": 1,
+      "face": {
+        "shape": "triangle_filled",
+        "color": "yellow"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_7_20",
+      "x": 3,
+      "y": 2,
+      "z": 1,
+      "face": {
+        "shape": "circle_filled",
+        "color": "blue"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_7_21",
+      "x": 2,
+      "y": 3,
+      "z": 1,
+      "face": {
+        "shape": "triangle_filled",
+        "color": "yellow"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_7_22",
+      "x": 2,
+      "y": 2,
+      "z": 1,
+      "face": {
+        "shape": "square_filled",
+        "color": "green"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_7_23",
+      "x": 4,
+      "y": 3,
+      "z": 1,
+      "face": {
+        "shape": "triangle_filled",
+        "color": "yellow"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_7_24",
+      "x": 3,
+      "y": 4,
+      "z": 1,
+      "face": {
+        "shape": "circle_empty",
+        "color": "purple"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_7_25",
+      "x": 3,
+      "y": 1,
+      "z": 1,
+      "face": {
+        "shape": "triangle_filled",
+        "color": "purple"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_7_26",
+      "x": 4,
+      "y": 2,
+      "z": 1,
+      "face": {
+        "shape": "circle_filled",
+        "color": "purple"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_7_27",
+      "x": 1,
+      "y": 3,
+      "z": 1,
+      "face": {
+        "shape": "circle_filled",
+        "color": "purple"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    }
+  ],
+  "toolCounts": {
+    "hint": 3,
+    "shuffle": 3
+  }
+}

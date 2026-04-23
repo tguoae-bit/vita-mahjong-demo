@@ -1,0 +1,742 @@
+{
+  "levelId": 13,
+  "difficulty": 24,
+  "gridSize": [
+    10,
+    5
+  ],
+  "tiles": [
+    {
+      "id": "t_13_0",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "face": {
+        "shape": "circle_filled",
+        "color": "orange"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_1",
+      "x": 1,
+      "y": 0,
+      "z": 0,
+      "face": {
+        "shape": "square_filled",
+        "color": "yellow"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_2",
+      "x": 2,
+      "y": 0,
+      "z": 0,
+      "face": {
+        "shape": "square_filled",
+        "color": "red"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_3",
+      "x": 3,
+      "y": 0,
+      "z": 0,
+      "face": {
+        "shape": "circle_filled",
+        "color": "blue"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_4",
+      "x": 4,
+      "y": 0,
+      "z": 0,
+      "face": {
+        "shape": "square_filled",
+        "color": "purple"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_5",
+      "x": 5,
+      "y": 0,
+      "z": 0,
+      "face": {
+        "shape": "triangle_filled",
+        "color": "purple"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_6",
+      "x": 6,
+      "y": 0,
+      "z": 0,
+      "face": {
+        "shape": "square_filled",
+        "color": "red"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_7",
+      "x": 7,
+      "y": 0,
+      "z": 0,
+      "face": {
+        "shape": "circle_empty",
+        "color": "orange"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_8",
+      "x": 8,
+      "y": 0,
+      "z": 0,
+      "face": {
+        "shape": "square_filled",
+        "color": "yellow"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_9",
+      "x": 9,
+      "y": 0,
+      "z": 0,
+      "face": {
+        "shape": "square_filled",
+        "color": "orange"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_10",
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "face": {
+        "shape": "square_filled",
+        "color": "yellow"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_11",
+      "x": 1,
+      "y": 1,
+      "z": 0,
+      "face": {
+        "shape": "square_filled",
+        "color": "purple"
+      },
+      "initialState": "back",
+      "isRemoved": false,
+      "currentState": "back"
+    },
+    {
+      "id": "t_13_12",
+      "x": 2,
+      "y": 1,
+      "z": 0,
+      "face": {
+        "shape": "circle_filled",
+        "color": "orange"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_13",
+      "x": 3,
+      "y": 1,
+      "z": 0,
+      "face": {
+        "shape": "circle_filled",
+        "color": "blue"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_14",
+      "x": 4,
+      "y": 1,
+      "z": 0,
+      "face": {
+        "shape": "circle_empty",
+        "color": "orange"
+      },
+      "initialState": "back",
+      "isRemoved": false,
+      "currentState": "back"
+    },
+    {
+      "id": "t_13_15",
+      "x": 5,
+      "y": 1,
+      "z": 0,
+      "face": {
+        "shape": "circle_empty",
+        "color": "orange"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_16",
+      "x": 6,
+      "y": 1,
+      "z": 0,
+      "face": {
+        "shape": "square_filled",
+        "color": "purple"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_17",
+      "x": 7,
+      "y": 1,
+      "z": 0,
+      "face": {
+        "shape": "circle_empty",
+        "color": "orange"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_18",
+      "x": 8,
+      "y": 1,
+      "z": 0,
+      "face": {
+        "shape": "square_filled",
+        "color": "red"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_19",
+      "x": 9,
+      "y": 1,
+      "z": 0,
+      "face": {
+        "shape": "square_filled",
+        "color": "purple"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_20",
+      "x": 0,
+      "y": 2,
+      "z": 0,
+      "face": {
+        "shape": "triangle_filled",
+        "color": "green"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_21",
+      "x": 1,
+      "y": 2,
+      "z": 0,
+      "face": {
+        "shape": "circle_empty",
+        "color": "blue"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_22",
+      "x": 2,
+      "y": 2,
+      "z": 0,
+      "face": {
+        "shape": "circle_empty",
+        "color": "green"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_23",
+      "x": 3,
+      "y": 2,
+      "z": 0,
+      "face": {
+        "shape": "circle_empty",
+        "color": "purple"
+      },
+      "initialState": "back",
+      "isRemoved": false,
+      "currentState": "back"
+    },
+    {
+      "id": "t_13_24",
+      "x": 4,
+      "y": 2,
+      "z": 0,
+      "face": {
+        "shape": "circle_empty",
+        "color": "purple"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_25",
+      "x": 5,
+      "y": 2,
+      "z": 0,
+      "face": {
+        "shape": "triangle_filled",
+        "color": "purple"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_26",
+      "x": 6,
+      "y": 2,
+      "z": 0,
+      "face": {
+        "shape": "circle_empty",
+        "color": "purple"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_27",
+      "x": 7,
+      "y": 2,
+      "z": 0,
+      "face": {
+        "shape": "square_filled",
+        "color": "purple"
+      },
+      "initialState": "back",
+      "isRemoved": false,
+      "currentState": "back"
+    },
+    {
+      "id": "t_13_28",
+      "x": 8,
+      "y": 2,
+      "z": 0,
+      "face": {
+        "shape": "triangle_filled",
+        "color": "green"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_29",
+      "x": 9,
+      "y": 2,
+      "z": 0,
+      "face": {
+        "shape": "circle_filled",
+        "color": "blue"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_30",
+      "x": 0,
+      "y": 3,
+      "z": 0,
+      "face": {
+        "shape": "square_filled",
+        "color": "orange"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_31",
+      "x": 1,
+      "y": 3,
+      "z": 0,
+      "face": {
+        "shape": "circle_empty",
+        "color": "green"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_32",
+      "x": 2,
+      "y": 3,
+      "z": 0,
+      "face": {
+        "shape": "circle_empty",
+        "color": "purple"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_33",
+      "x": 3,
+      "y": 3,
+      "z": 0,
+      "face": {
+        "shape": "square_filled",
+        "color": "yellow"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_34",
+      "x": 4,
+      "y": 3,
+      "z": 0,
+      "face": {
+        "shape": "circle_empty",
+        "color": "blue"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_35",
+      "x": 5,
+      "y": 3,
+      "z": 0,
+      "face": {
+        "shape": "circle_empty",
+        "color": "blue"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_36",
+      "x": 6,
+      "y": 3,
+      "z": 0,
+      "face": {
+        "shape": "square_filled",
+        "color": "red"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_37",
+      "x": 7,
+      "y": 3,
+      "z": 0,
+      "face": {
+        "shape": "square_filled",
+        "color": "yellow"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_38",
+      "x": 8,
+      "y": 3,
+      "z": 0,
+      "face": {
+        "shape": "square_filled",
+        "color": "yellow"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_39",
+      "x": 9,
+      "y": 3,
+      "z": 0,
+      "face": {
+        "shape": "circle_filled",
+        "color": "orange"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_40",
+      "x": 0,
+      "y": 4,
+      "z": 0,
+      "face": {
+        "shape": "triangle_filled",
+        "color": "purple"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_41",
+      "x": 1,
+      "y": 4,
+      "z": 0,
+      "face": {
+        "shape": "circle_filled",
+        "color": "orange"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_42",
+      "x": 4,
+      "y": 2,
+      "z": 1,
+      "face": {
+        "shape": "square_filled",
+        "color": "purple"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_43",
+      "x": 4,
+      "y": 1,
+      "z": 1,
+      "face": {
+        "shape": "triangle_filled",
+        "color": "purple"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_44",
+      "x": 5,
+      "y": 2,
+      "z": 1,
+      "face": {
+        "shape": "circle_filled",
+        "color": "orange"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_45",
+      "x": 5,
+      "y": 1,
+      "z": 1,
+      "face": {
+        "shape": "circle_filled",
+        "color": "orange"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_46",
+      "x": 3,
+      "y": 2,
+      "z": 1,
+      "face": {
+        "shape": "circle_empty",
+        "color": "green"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_47",
+      "x": 4,
+      "y": 3,
+      "z": 1,
+      "face": {
+        "shape": "square_filled",
+        "color": "orange"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_48",
+      "x": 4,
+      "y": 0,
+      "z": 1,
+      "face": {
+        "shape": "triangle_filled",
+        "color": "green"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_49",
+      "x": 3,
+      "y": 1,
+      "z": 1,
+      "face": {
+        "shape": "square_filled",
+        "color": "orange"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_50",
+      "x": 6,
+      "y": 2,
+      "z": 1,
+      "face": {
+        "shape": "circle_empty",
+        "color": "green"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_51",
+      "x": 5,
+      "y": 3,
+      "z": 1,
+      "face": {
+        "shape": "square_filled",
+        "color": "orange"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_52",
+      "x": 5,
+      "y": 0,
+      "z": 1,
+      "face": {
+        "shape": "square_filled",
+        "color": "orange"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_53",
+      "x": 6,
+      "y": 1,
+      "z": 1,
+      "face": {
+        "shape": "circle_empty",
+        "color": "blue"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_54",
+      "x": 2,
+      "y": 2,
+      "z": 1,
+      "face": {
+        "shape": "triangle_filled",
+        "color": "green"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    },
+    {
+      "id": "t_13_55",
+      "x": 3,
+      "y": 3,
+      "z": 1,
+      "face": {
+        "shape": "circle_filled",
+        "color": "blue"
+      },
+      "initialState": "front",
+      "isRemoved": false,
+      "currentState": "front"
+    }
+  ],
+  "toolCounts": {
+    "hint": 3,
+    "shuffle": 3
+  }
+}

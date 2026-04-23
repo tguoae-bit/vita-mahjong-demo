@@ -1,0 +1,14 @@
+.board-area {
+  position: absolute;
+  top: 60px;
+  left: 0;
+  width: 100%;
+  height: 670px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tile-stack {
+  position: relative;
+}

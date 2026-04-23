@@ -1,0 +1,72 @@
+.tile {
+  width: 44px;
+  height: 58px;
+  background: linear-gradient(170deg, #fefefe 0%, #f5f0e8 100%);
+  border-radius: 5px;
+  box-shadow:
+    3px 4px 0 rgba(0, 0, 0, 0.28),
+    4px 5px 6px rgba(0, 0, 0, 0.15),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    inset 0 -3px 0 rgba(0, 0, 0, 0.1);
+  border: 1px solid #c8b89a;
+  border-bottom: 3px solid #a89070;
+  border-right: 2px solid #b8a080;
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  transition: transform 0.1s;
+}
+
+.tile.clickable {
+  cursor: pointer;
+}
+
+.tile.clickable:hover {
+  transform: translateY(-2px);
+}
+
+.tile.not-clickable {
+  cursor: default;
+  filter: brightness(0.68) saturate(0.7);
+}
+
+.tile.selected {
+  box-shadow:
+    0 0 0 3px #f39c12,
+    3px 4px 0 rgba(0, 0, 0, 0.28),
+    4px 5px 6px rgba(0, 0, 0, 0.15);
+  border-color: #f39c12;
+}
+
+.tile-back {
+  background: linear-gradient(145deg, #4a5a6e, #2d3a4a);
+  border-color: #3a4a5a;
+  border-bottom-color: #1a2530;
+  border-right-color: #2a3848;
+}
+
+.tile.tile-colliding {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.tile.hinted {
+  box-shadow:
+    0 0 0 3px #27ae60,
+    0 0 10px rgba(39, 174, 96, 0.6),
+    3px 4px 0 rgba(0, 0, 0, 0.28),
+    4px 5px 6px rgba(0, 0, 0, 0.15);
+  animation: hint-pulse 0.5s ease-in-out infinite alternate;
+}
+
+@keyframes hint-pulse {
+  from { box-shadow: 0 0 0 3px #27ae60, 0 0 8px rgba(39, 174, 96, 0.5), 3px 4px 0 rgba(0,0,0,0.28); }
+  to   { box-shadow: 0 0 0 3px #2ecc71, 0 0 16px rgba(46, 204, 113, 0.8), 3px 4px 0 rgba(0,0,0,0.28); }
+}
+
+.shape-icon {
+  width: 24px;
+  height: 24px;
+}
